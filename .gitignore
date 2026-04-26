@@ -1,0 +1,80 @@
+# ============================================================
+# azure-analytics-poc — .gitignore
+# ============================================================
+
+# ── Private README files (contain real Azure resource names,
+#    subscription IDs, tenant IDs, storage keys, workspace URLs,
+#    principal IDs, cluster IDs, and access tokens) ──────────
+01_PROJECT_OVERVIEW.md
+02_SEED_DATA_GENERATOR.md
+03_SEED_DATA_TECHNICAL.md
+04_AZURE_CLI_ADLS_SETUP.md
+05_DATABRICKS_INFRASTRUCTURE.md
+06_DATABRICKS_NOTEBOOKS.md
+07_COST_MANAGEMENT.md
+
+# ── Environment and secrets ──────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ── Generated synthetic data (large, no value in GitHub) ────
+synthetic-procurement-data/
+synthetic-procurement-data-small/
+synthetic-procurement-data-*/
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── PyCharm / JetBrains ──────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ── VS Code ──────────────────────────────────────────────────
+.vscode/
+*.code-workspace
+
+# ── macOS ────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Test / coverage ──────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ── Jupyter ──────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Databricks ───────────────────────────────────────────────
+.databricks/
